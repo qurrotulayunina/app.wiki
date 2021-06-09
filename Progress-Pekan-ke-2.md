@@ -1,2 +1,5 @@
 ## Progress Pekan ke-2
-Pada pekan ini pengerjaan projek sudah masuk ketahap membuat menu. Halaman login dan register sudah selesai dibuat. Namun untuk User Interfacenya belum dimaksimalkan karena masih berfokus pada fungsionalitas aplikasi.
+
+* Halaman login dan register sudah selesai dibuat. 
+* Untuk selanjutnya akan dilakukan pengerjaan pada halaman menu. 
+* Namun untuk User Interfacenya belum dimaksimalkan karena masih berfokus pada fungsionalitas tiap komponen.
