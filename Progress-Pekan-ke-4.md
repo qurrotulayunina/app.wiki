@@ -1,3 +1,3 @@
-# Progress Pekan ke 
+## Progress Pekan ke 4
 
-Pembuatan komponen produk
+Melanjutkan pembuatan komponen produk, melengkapi apa saja yang akan ditampilkan pada komponen produk
