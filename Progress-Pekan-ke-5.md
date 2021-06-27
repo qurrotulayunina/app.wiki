@@ -1,3 +1,4 @@
 ## Progress Pekan Ke 5
-Membuat komponen dashboard
-Melanjutkan pembuatan komponen pada produk beserta firebasenya
+### Membuat komponen dashboard
+### Autentikasi register dan login dengan firebase
+### Melanjutkan pembuatan komponen produk
